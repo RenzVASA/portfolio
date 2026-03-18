@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RenzVASA — Dev & Électronique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="nav-logo"><span>//</span> RenzVASA</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#apropos">~/about</a></li>
+      <li><a href="#projets">~/projets</a></li>
+      <li><a href="#competences">~/skills</a></li>
+      <li><a href="#contact">~/contact</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-glow2"></div>
+    <div class="hero-content">
+      <div class="hero-tag">Disponible pour stage / alternance</div>
+      <h1>
+        <span class="name">RenzVASA</span>
+        <span class="role">Dev &amp; Elec</span>
+      </h1>
+      <p class="hero-desc">
+        // Développeur web passionné d'électronique.<br>
+        // HTML · CSS · JS · Electron · Proteus · Soudure.<br>
+        // Du circuit imprimé à l'interface web — je fais les deux.<span class="cursor"></span>
+      </p>
+      <div class="hero-btns">
+        <a href="#projets" class="btn-primary">▶ Voir mes projets</a>
+        <a href="https://github.com/RenzVASA" target="_blank" rel="noopener" class="btn-secondary">⌥ GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section id="apropos">
+    <div class="section-label">01 — About</div>
+    <h2>À propos de moi</h2>
+    <div class="about-grid reveal">
+      <div class="about-text">
+        <p>Je suis <strong>développeur web et électronicien</strong>, passionné par la création de projets qui mêlent logiciel et matériel. J'aime concevoir des interfaces web propres autant que souder des circuits sur mes cartes PCB.</p>
+        <p>Je maîtrise <strong>HTML, CSS et JavaScript</strong> pour le web, ainsi qu'<strong>Electron</strong> pour créer des applications desktop. J'ai aussi réalisé un <strong>site client réel</strong> sous WordPress avec +100 pages de contenu structuré, gestion d'hébergement et de domaine inclus.</p>
+        <p>Côté hardware, je conçois des cartes sur <strong>Proteus 8</strong> et je les réalise moi-même à la soudure. Mon projet phare : un système <strong>Ambi-Light</strong> piloté par un D1 Mini (ESP8266) avec WLED.</p>
+      </div>
+      <div>
+        <div class="skills-grid">
+          <div class="skill-badge"><span class="skill-dot"></span>HTML5</div>
+          <div class="skill-badge"><span class="skill-dot"></span>CSS3</div>
+          <div class="skill-badge"><span class="skill-dot"></span>JavaScript</div>
+          <div class="skill-badge"><span class="skill-dot"></span>Electron.js</div>
+          <div class="skill-badge"><span class="skill-dot"></span>WordPress</div>
+          <div class="skill-badge"><span class="skill-dot green"></span>Proteus 8</div>
+          <div class="skill-badge"><span class="skill-dot green"></span>Soudure PCB</div>
+          <div class="skill-badge"><span class="skill-dot green"></span>ESP8266</div>
+          <div class="skill-badge"><span class="skill-dot green"></span>WLED</div>
+          <div class="skill-badge"><span class="skill-dot red"></span>Git / GitHub</div>
+          <div class="skill-badge"><span class="skill-dot red"></span>LED WS2812B</div>
+          <div class="skill-badge"><span class="skill-dot red"></span>Hébergement web</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJETS -->
+  <section id="projets" class="section-wide">
+    <div class="section-label">02 — Projects</div>
+    <h2>Mes projets</h2>
+    <div class="projects-grid">
+
+      <!-- Projet featured -->
+      <div class="project-card featured reveal">
+        <div class="project-top">
+          <div class="project-top-left">
+            <span class="project-icon">💡</span>
+            <span class="featured-badge">★ Projet phare</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/RenzVASA/Projet-Ambi-Light-D1-Mini" target="_blank" rel="noopener">↗ GitHub</a>
+          </div>
+        </div>
+        <div class="project-title">Ambi-Light D1 Mini</div>
+        <p class="project-desc">Système d'éclairage ambiant piloté via Wi-Fi avec un microcontrôleur ESP8266 (Wemos D1 Mini). Firmware WLED, bande LED WS2812B, schéma de câblage custom sous Proteus 8, calcul de consommation et documentation complète.</p>
+        <div class="project-tags">
+          <span class="project-tag">ESP8266</span>
+          <span class="project-tag">WLED</span>
+          <span class="project-tag green">Proteus 8</span>
+          <span class="project-tag green">Soudure</span>
+          <span class="project-tag">WS2812B</span>
+          <span class="project-tag">Wi-Fi</span>
+        </div>
+      </div>
+
+      <!-- Projet 2 : Portfolio -->
+      <div class="project-card reveal">
+        <div class="project-top">
+          <span class="project-icon">🌐</span>
+          <div class="project-links">
+            <a href="https://github.com/RenzVASA" target="_blank" rel="noopener">↗ GitHub</a>
+          </div>
+        </div>
+        <div class="project-title">Portfolio Web</div>
+        <p class="project-desc">Ce portfolio — une single page responsive avec design dark-tech, animations CSS et navigation fluide. Aucun framework, 100% vanilla HTML/CSS/JS.</p>
+        <div class="project-tags">
+          <span class="project-tag">HTML5</span>
+          <span class="project-tag">CSS3</span>
+          <span class="project-tag">JavaScript</span>
+          <span class="project-tag green">Responsive</span>
+        </div>
+      </div>
+
+      <!-- Projet 3 : Maison d'Este -->
+      <div class="project-card reveal">
+        <div class="project-top">
+          <span class="project-icon">🐕</span>
+          <div class="project-links">
+            <a href="https://maisondeste.fr" target="_blank" rel="noopener">↗ Voir le site</a>
+          </div>
+        </div>
+        <div class="project-title">Maison d'Este</div>
+        <p class="project-desc">Site client pour un élevage canin Am'Staff &amp; Pinscher nain. Navigation hiérarchique sur 4 niveaux, +100 fiches individuelles par chien, historique de production depuis 2000, galerie photo, livre d'or et gestion de domaine complète. Site actif et mis à jour régulièrement.</p>
+        <div class="project-tags">
+          <span class="project-tag">WordPress</span>
+          <span class="project-tag">HTML/CSS</span>
+          <span class="project-tag green">Client réel</span>
+          <span class="project-tag green">+100 pages</span>
+          <span class="project-tag">Hébergement</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMPÉTENCES -->
+  <section id="competences">
+    <div class="section-label">03 — Skills</div>
+    <h2>Compétences techniques</h2>
+    <div class="competences-grid reveal">
+
+      <div class="comp-block">
+        <div class="comp-title">⟨/⟩ Web</div>
+        <div class="comp-item">
+          <div class="comp-item-head">
+            <span class="comp-name">HTML / CSS</span>
+            <span class="comp-pct">80%</span>
+          </div>
+          <div class="comp-bar"><div class="comp-fill" style="--w:80%"></div></div>
+        </div>
+        <div class="comp-item">
+          <div class="comp-item-head">
+            <span class="comp-name">JavaScript</span>
+            <span class="comp-pct">65%</span>
+          </div>
+          <div class="comp-bar"><div class="comp-fill" style="--w:65%"></div></div>
+        </div>
+        <div class="comp-item">
+          <div class="comp-item-head">
+            <span class="comp-name">WordPress</span>
+            <span class="comp-pct">70%</span>
+          </div>
+          <div class="comp-bar"><div class="comp-fill" style="--w:70%"></div></div>
+        </div>
+        <div class="comp-item">
+          <div class="comp-item-head">
+            <span class="comp-name">Responsive Design</span>
+            <span class="comp-pct">75%</span>
+          </div>
+          <div class="comp-bar"><div class="comp-fill" style="--w:75%"></div></div>
+        </div>
+      </div>
+
+      <div class="comp-block">
+        <div class="comp-title accent2">▣ Desktop &amp; Systèmes</div>
+        <div class="comp-item">
+          <div class="comp-item-head">
+            <span class="comp-name">Electron.js</span>
+            <span class="comp-pct">55%</span>
+          </div>
+          <div class="comp-bar"><div class="comp-fill green" style="--w:55%"></div></div>
+        </div>
+        <div class="comp-item">
+          <div class="comp-item-head">
+            <span class="comp-name">Git / GitHub</span>
+            <span class="comp-pct">60%</span>
+          </div>
+          <div class="comp-bar"><div class="comp-fill green" style="--w:60%"></div></div>
+        </div>
+        <div class="comp-item">
+          <div class="comp-item-head">
+            <span class="comp-name">API REST / Fetch</span>
+            <span class="comp-pct">50%</span>
+          </div>
+          <div class="comp-bar"><div class="comp-fill green" style="--w:50%"></div></div>
+        </div>
+      </div>
+
+      <div class="comp-block">
+        <div class="comp-title accent3">⚡ Électronique</div>
+        <div class="comp-item">
+          <div class="comp-item-head">
+            <span class="comp-name">Proteus 8</span>
+            <span class="comp-pct">70%</span>
+          </div>
+          <div class="comp-bar"><div class="comp-fill red" style="--w:70%"></div></div>
+        </div>
+        <div class="comp-item">
+          <div class="comp-item-head">
+            <span class="comp-name">Soudure PCB</span>
+            <span class="comp-pct">75%</span>
+          </div>
+          <div class="comp-bar"><div class="comp-fill red" style="--w:75%"></div></div>
+        </div>
+        <div class="comp-item">
+          <div class="comp-item-head">
+            <span class="comp-name">ESP8266 / Arduino</span>
+            <span class="comp-pct">65%</span>
+          </div>
+          <div class="comp-bar"><div class="comp-fill red" style="--w:65%"></div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-center">
+    <div class="section-label center">04 — Contact</div>
+    <h2>Me contacter</h2>
+    <div class="contact-box reveal">
+      <p>
+        Tu veux voir mes projets, discuter d'un stage ou d'une collaboration ?<br>
+        Mon code est open source — tout est sur GitHub.
+      </p>
+      <div class="contact-links">
+        <a href="https://github.com/RenzVASA" target="_blank" rel="noopener" class="btn-primary">⌥ GitHub</a>
+        <a href="mailto:ton@email.com" class="btn-secondary">✉ Email</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 <span class="footer-accent">RenzVASA</span> — Fait à la main, sans framework.</p>
+    <p><span class="footer-accent">// </span>Dev &amp; Électronique</p>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
